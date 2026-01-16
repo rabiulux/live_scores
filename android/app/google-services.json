@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "233596554684",
+    "project_id": "football-scroes",
+    "storage_bucket": "football-scroes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233596554684:android:46ef0309bfb1384687efb9",
+        "android_client_info": {
+          "package_name": "com.smartbanglait.live_scores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgbkxehw55BR8TxQbAK9bHFeVPgd1GUVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
